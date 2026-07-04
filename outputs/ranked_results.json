@@ -1,0 +1,66 @@
+{
+  "query": "tokyo olympics covid safety",
+  "retrieval_hits": [
+    {
+      "doc_id": "1",
+      "title": "Bridgestone CEO Backs Safe Tokyo Olympics, Dials Back Marketing",
+      "score": 25.631,
+      "matched_terms": [
+        "tokyo",
+        "olympics",
+        "covid",
+        "safety"
+      ]
+    },
+    {
+      "doc_id": "3195",
+      "title": "Japan Carmakers Cancel 2021 Tokyo Motor Show Due to Pandemic",
+      "score": 20.8571,
+      "matched_terms": [
+        "tokyo",
+        "olympics",
+        "safety"
+      ]
+    },
+    {
+      "doc_id": "3583",
+      "title": "Japan\u2019s Suga Recommends Tokyo Virus Emergency as Olympics Near",
+      "score": 19.4601,
+      "matched_terms": [
+        "tokyo",
+        "olympics",
+        "covid"
+      ]
+    },
+    {
+      "doc_id": "3642",
+      "title": "Japan Shuts Tokyo Bars, Bans Sports Fans in New Virus Emergency",
+      "score": 19.1734,
+      "matched_terms": [
+        "tokyo",
+        "olympics",
+        "covid"
+      ]
+    },
+    {
+      "doc_id": "432",
+      "title": "Japan\u2019s Suga to Decide Friday on Tokyo Virus Emergency Extension",
+      "score": 17.4864,
+      "matched_terms": [
+        "tokyo",
+        "olympics",
+        "covid"
+      ]
+    }
+  ],
+  "summary": {
+    "doc_id": "1",
+    "title": "Bridgestone CEO Backs Safe Tokyo Olympics, Dials Back Marketing",
+    "sentences": [
+      "(Bloomberg) -- Bridgestone Corp. will support the Tokyo Olympics and Paralympic games as a key sponsor as long as the safety of participants is secured, Chief Executive Officer Shuichi Ishibashi said.",
+      "The country is set to declare a state of emergency as cities including Tokyo and Osaka face another surge in cases.",
+      "Last week, Toshihiro Nikai, a senior official in Japan\u2019s ruling party, indicated that canceling the Tokyo Olympics was an option."
+    ],
+    "text": "(Bloomberg) -- Bridgestone Corp. will support the Tokyo Olympics and Paralympic games as a key sponsor as long as the safety of participants is secured, Chief Executive Officer Shuichi Ishibashi said. The country is set to declare a state of emergency as cities including Tokyo and Osaka face another surge in cases. Last week, Toshihiro Nikai, a senior official in Japan\u2019s ruling party, indicated that canceling the Tokyo Olympics was an option."
+  }
+}
